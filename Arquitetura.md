@@ -21,18 +21,6 @@ O pipeline é dividido em três camadas principais:
 - Otimizados com particionamento por data e clustering por `symbol` ou outra coluna de análise.
 - Servem como base para dashboards e análises.
 
-
-## Tecnologias Utilizadas
-
-| Componente     | Ferramenta             | Função                                      |
-|----------------|------------------------|---------------------------------------------|
-| Orquestração   | Apache Airflow         | Agendamento e execução das tarefas          |
-| Armazenamento  | Google Cloud Storage   | Armazena arquivos brutos e tratados         |
-| Data Warehouse | BigQuery               | Análises e visualizações com dados otimizados |
-| Dashboards     | Looker Studio          | Visualizações interativas com dados do BQ   |
-| Scripts        | Python                 | Lógica de ingestão e transformação          |
-
-
 ## Fluxo de Dados Explicado
 
 O fluxo de dados do projeto segue uma sequência automatizada de etapas:
