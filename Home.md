@@ -6,8 +6,6 @@ Este projeto tem como objetivo desenvolver uma plataforma de integração e aná
 
 > A estrutura e organização do projeto foram inspiradas em experiências reais e adaptadas para fins didáticos.
 
----
-
 ## Índice da Documentação
 
 - [Visão Geral](./Visao-Geral)
@@ -15,8 +13,6 @@ Este projeto tem como objetivo desenvolver uma plataforma de integração e aná
 - [Arquitetura da Solução](./Arquitetura)
 - [Etapas do Projeto](./Etapas-do-Projeto)
 - [Tecnologias Utilizadas](./Tecnologias)
-
----
 
 ## Recomendado para novos colaboradores
 
