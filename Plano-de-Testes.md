@@ -11,7 +11,7 @@ A estratégia de testes está alinhada com os princípios do **Modelo V** de ver
 - Garantir performance, segurança e confiabilidade da plataforma.
 - Testar o sistema como um todo em ambiente de desenvolvimento/sandbox.
 
-## 1. Testes de Unidade
+## 1. Testes Unitários 
 
 ### O que testar?
 - Funções Python responsáveis por chamadas à API, tratamento de dados e validações.
